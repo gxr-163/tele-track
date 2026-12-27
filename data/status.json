@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated": "2026-12-26T21:42:39.899Z",
+    "generated": "2026-12-27T01:25:44.891Z",
     "counts": {
       "gov": 60,
-      "media": 191,
+      "media": 186,
       "papers": 40,
-      "total": 251,
+      "total": 246,
       "govRaw": 140,
-      "mediaRaw": 203
+      "mediaRaw": 202
     },
     "targets": [
       "Australia/Australian Mining",
@@ -60,22 +60,25 @@
       "Australia/SMH.com.au",
       "Australia/The Economic Times",
       "Australia/The Indian Express",
-      "Australia/The Japan Times",
       "Australia/The Next Web",
+      "Australia/The Post NZ",
+      "Australia/Uchumi360",
       "Australia/pv-magazine-australia.com",
       "Australia/thedriven.io",
       "China/36氪 36Kr",
-      "China/CEO Economy",
       "China/InfoQ",
-      "China/QQ News",
       "China/RFI",
       "China/TradingView",
       "China/ithome.com",
       "China/tmtpost.com",
+      "China/世纪新能源网",
       "China/东方财富",
+      "China/中国新闻网",
       "China/搜狐网",
       "China/维度网",
+      "China/观察者网",
       "China/证券之星",
+      "China/财新",
       "China/财联社",
       "France/Bénin Web TV",
       "France/Cabinet Gossement AVOCATS",
@@ -85,13 +88,11 @@
       "France/Les Numériques",
       "France/Les Smartgrids",
       "France/Vietnam.vn",
-      "France/actu-environnement.com",
       "France/connaissancedesenergies.org",
       "France/energynews.pro",
       "France/journaldunet.com",
       "Germany/Aargauer Zeitung",
       "Germany/Frankfurter Allgemeine",
-      "Germany/Handelsblatt",
       "Germany/Heidenheimer Zeitung",
       "Germany/IHK",
       "Germany/IT-Administrator",
@@ -104,18 +105,17 @@
       "Germany/pv-magazine.com",
       "Germany/pv-magazine.de",
       "Germany/재경일보",
+      "Japan/AppBank",
       "Japan/Buzzap！（バザップ！）",
       "Japan/PR TIMES",
-      "Japan/The Japan Times",
       "Japan/Vietnam.vn",
       "Japan/Yahoo!ニュース",
       "Japan/itmedia.co.jp",
-      "Japan/kabu-ir.com",
       "Japan/アットプレス",
       "Japan/イザ！",
       "Japan/セレクトラ",
       "Japan/ドリームニュース",
-      "Japan/環境ビジネスオンライン",
+      "Japan/ｄメニューニュース",
       "Netherlands/AI Wereld",
       "Netherlands/Dutch News",
       "Netherlands/Dutchcowboys",
@@ -127,7 +127,6 @@
       "Netherlands/tweakers.net",
       "South Korea/2news.co.kr",
       "South Korea/JTBC",
-      "South Korea/Yonhap News",
       "South Korea/Yonhap News EN",
       "South Korea/thelec.kr",
       "South Korea/글로벌이코노믹",
@@ -137,11 +136,10 @@
       "South Korea/비건뉴스",
       "South Korea/연합뉴스",
       "South Korea/전자신문",
-      "South Korea/제민일보",
       "South Korea/지디넷코리아",
       "South Korea/포인트경제",
+      "South Korea/한국경제",
       "Sweden/Aktiellt",
-      "Sweden/SVT Nyheter",
       "Sweden/Securities.io",
       "Sweden/Tidningen Energi",
       "Sweden/Unite.AI",
@@ -158,15 +156,15 @@
       "Switzerland/futurezone.de",
       "Switzerland/moneycab.com",
       "UK/BigGo Finance",
-      "UK/BusinessCloud",
       "UK/ET Telecom",
       "UK/Engadget",
       "UK/Oxford Mail",
       "UK/Tekedia",
       "UK/The Business Times",
-      "UK/The Times",
+      "UK/The National Scot",
       "UK/TipRanks",
       "UK/W.Media",
+      "UK/chinadailyhk",
       "UK/energylivenews.com",
       "UK/news.sky.com",
       "USA/BIS",
@@ -178,7 +176,6 @@
       "USA/Denkstrom",
       "USA/ET EnergyWorld",
       "USA/ET Telecom",
-      "USA/EVWORLD.COM",
       "USA/FCC",
       "USA/Federal Register",
       "USA/Howl.link",
@@ -351,7 +348,7 @@
     {
       "src": "feed/www.c114.com.cn",
       "ok": false,
-      "detail": "HTTP 404",
+      "detail": "fetch failed",
       "probe": true
     },
     {
@@ -458,8 +455,8 @@
     },
     {
       "src": "feed/www.actu-environnement.com",
-      "ok": true,
-      "detail": "4 items",
+      "ok": false,
+      "detail": "fetch failed",
       "probe": false
     },
     {
@@ -482,14 +479,14 @@
     },
     {
       "src": "feed/services.lesechos.fr",
-      "ok": true,
-      "detail": "4 items -> Les Echos",
+      "ok": false,
+      "detail": "HTTP 403",
       "probe": false
     },
     {
       "src": "feed/services.lesechos.fr",
-      "ok": true,
-      "detail": "4 items -> Les Echos",
+      "ok": false,
+      "detail": "HTTP 403",
       "probe": false
     },
     {
@@ -524,8 +521,8 @@
     },
     {
       "src": "feed/www.svt.se",
-      "ok": true,
-      "detail": "4 items -> SVT Nyheter",
+      "ok": false,
+      "detail": "HTTP 403",
       "probe": false
     },
     {
@@ -548,8 +545,8 @@
     },
     {
       "src": "feed/businesscloud.co.uk",
-      "ok": true,
-      "detail": "4 items -> BusinessCloud",
+      "ok": false,
+      "detail": "fetch failed",
       "probe": false
     },
     {
@@ -639,7 +636,7 @@
     {
       "src": "media topic gate",
       "ok": true,
-      "detail": "127 off-industry items demoted",
+      "detail": "109 off-industry items demoted",
       "probe": false
     },
     {
